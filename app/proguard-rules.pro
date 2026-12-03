@@ -1,0 +1,3 @@
+-keep class com.canon.multicampro.domain.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
